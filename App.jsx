@@ -1,0 +1,315 @@
+import { useEffect, useRef, useState } from "react";
+import { motion } from "motion/react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Lenis from "lenis";
+
+gsap.registerPlugin(ScrollTrigger);
+
+const navItems = [
+  ["Tentang", "#about"],
+  ["Eksplorasi", "#explore"],
+  ["Publikasi", "#publication"],
+  ["Kontak", "#contact"],
+];
+
+const worlds = [
+  {
+    number: "01",
+    eyebrow: "FOUNDATION · CONCEPTS",
+    title: "Matematika",
+    description: "Menjelajahi konsep matematika dari dasar hingga tingkat lanjut melalui penjelasan yang terstruktur dan visual.",
+    tag: "Pure Mathematics",
+    symbol: "∑",
+  },
+  {
+    number: "02",
+    eyebrow: "DATA · DISCOVERY",
+    title: "Shiotistics",
+    description: "Membaca cerita di balik data melalui statistika, analisis, visualisasi, dan pendekatan komputasional.",
+    tag: "Statistics & Data",
+    symbol: "σ",
+  },
+  {
+    number: "03",
+    eyebrow: "LEARNING · COMMUNITY",
+    title: "Bimbel Shio",
+    description: "Ruang diskusi untuk memahami persoalan, membangun intuisi, dan menemukan cara berpikir matematis.",
+    tag: "Learning Space",
+    symbol: "⌘",
+  },
+];
+
+const activities = [
+  { id: "A", title: "Belajar konsep", text: "Materi matematika dan statistika yang disusun agar lebih mudah dieksplorasi.", icon: "∫" },
+  { id: "B", title: "Menganalisis data", text: "Eksplorasi data, interpretasi hasil, dan penerapan metode statistik.", icon: "⌁" },
+  { id: "C", title: "Berbagi gagasan", text: "Publikasi, catatan pembelajaran, dan kolaborasi lintas bidang.", icon: "✳" },
+];
+
+function WordReveal({ children, className = "" }) {
+  return (
+    <span className={`word-reveal ${className}`} data-word-reveal>
+      {children}
+    </span>
+  );
+}
+
+function Arrow({ diagonal = false }) {
+  return <span aria-hidden="true" className="arrow">{diagonal ? "↗" : "→"}</span>;
+}
+
+export default function App() {
+  const root = useRef(null);
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      // Split heading text into word spans and reveal each word on scroll.
+      gsap.utils.toArray("[data-word-reveal]").forEach((element) => {
+        const words = element.textContent.trim().split(/\s+/);
+        element.innerHTML = words.map((word) => `<span class="word-mask"><span class="word">${word}</span></span>`).join(" ");
+        gsap.from(element.querySelectorAll(".word"), {
+          yPercent: 115,
+          opacity: 0,
+          duration: 0.85,
+          stagger: 0.095,
+          ease: "power4.out",
+          scrollTrigger: {
+            trigger: element,
+            start: "top 88%",
+            once: true,
+          },
+        });
+      });
+
+      gsap.from(".hero-kicker, .hero-copy, .hero-actions", {
+        y: 24,
+        opacity: 0,
+        duration: 0.9,
+        stagger: 0.15,
+        delay: 0.2,
+        ease: "power3.out",
+      });
+
+      gsap.from(".hero-orbit", {
+        scale: 0.78,
+        opacity: 0,
+        rotate: -18,
+        duration: 1.4,
+        delay: 0.25,
+        ease: "power3.out",
+      });
+
+      gsap.utils.toArray(".line-reveal").forEach((el) => {
+        gsap.from(el, {
+          scaleX: 0,
+          transformOrigin: "left center",
+          duration: 1.1,
+          ease: "power3.inOut",
+          scrollTrigger: { trigger: el, start: "top 90%", once: true },
+        });
+      });
+
+      gsap.utils.toArray(".fade-up").forEach((el) => {
+        gsap.from(el, {
+          y: 34,
+          opacity: 0,
+          duration: 0.8,
+          ease: "power3.out",
+          scrollTrigger: { trigger: el, start: "top 88%", once: true },
+        });
+      });
+    }, root);
+
+    // Lenis smooth scroll, synchronized with GSAP ScrollTrigger.
+    const lenis = new Lenis({
+      duration: 1.15,
+      smoothWheel: true,
+      wheelMultiplier: 0.9,
+      touchMultiplier: 1.4,
+    });
+    lenis.on("scroll", ScrollTrigger.update);
+    const tick = (time) => lenis.raf(time * 1000);
+    gsap.ticker.add(tick);
+    gsap.ticker.lagSmoothing(0);
+
+    return () => {
+      ctx.revert();
+      lenis.destroy();
+      gsap.ticker.remove(tick);
+    };
+  }, []);
+
+  const closeMenu = () => setMenuOpen(false);
+
+  return (
+    <main ref={root}>
+      <div className="ambient ambient-one" />
+      <div className="ambient ambient-two" />
+      <div className="ambient ambient-three" />
+
+      <header className="site-header">
+        <a className="brand" href="#home" onClick={closeMenu} aria-label="Shio Math home">
+          <span className="brand-mark">S<span>∴</span></span>
+          <span className="brand-name">shio<span>math</span></span>
+        </a>
+        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
+          <span /><span />
+        </button>
+        <nav className={menuOpen ? "nav-links open" : "nav-links"}>
+          {navItems.map(([label, href]) => (
+            <a key={href} href={href} onClick={closeMenu}>{label}</a>
+          ))}
+          <a className="nav-cta" href="#contact" onClick={closeMenu}>Mari terhubung <Arrow diagonal /></a>
+        </nav>
+      </header>
+
+      <section className="hero section-shell" id="home">
+        <div className="hero-content">
+          <div className="hero-kicker"><span className="status-dot" /> A SPACE TO EXPLORE MATHEMATICS</div>
+          <h1>
+            <WordReveal>Temukan makna</WordReveal>
+            <WordReveal className="gradient-text">di balik angka.</WordReveal>
+          </h1>
+          <p className="hero-copy">
+            Selamat datang di <strong>Shio Math</strong> — ruang untuk mempelajari matematika,
+            memahami data, dan menemukan bagaimana keduanya hadir dalam kehidupan.
+          </p>
+          <div className="hero-actions">
+            <a href="#explore" className="button button-dark">Jelajahi dunia Shio <Arrow /></a>
+            <a href="#about" className="text-link">Kenali Shio Math <Arrow diagonal /></a>
+          </div>
+          <div className="hero-footnote"><span>01 / 03</span><span className="footnote-line" /><span>LEARN · DISCOVER · CREATE</span></div>
+        </div>
+
+        <div className="hero-art" aria-label="Abstract mathematical aurora illustration">
+          <div className="hero-orbit">
+            <div className="orbit-ring ring-one" />
+            <div className="orbit-ring ring-two" />
+            <div className="orbit-ring ring-three" />
+            <div className="orbit-core"><span>∫</span><small>SHIO<br />MATH</small></div>
+            <span className="float-symbol symbol-one">π</span>
+            <span className="float-symbol symbol-two">∑</span>
+            <span className="float-symbol symbol-three">∞</span>
+            <span className="float-symbol symbol-four">x²</span>
+            <div className="orbit-caption">THE LANGUAGE<br />OF THE UNIVERSE</div>
+          </div>
+          <div className="art-note"><span className="note-star">✳</span><span>Mathematics is<br />an ongoing journey.</span></div>
+        </div>
+        <div className="hero-bottom-label">EST. 2026 <span>✳</span> AN INDEPENDENT LEARNING INITIATIVE</div>
+      </section>
+
+      <section className="intro-section section-shell" id="about">
+        <div className="section-index fade-up"><span>01</span> / ABOUT THE SPACE</div>
+        <div className="intro-grid">
+          <h2 className="section-heading"><WordReveal>Belajar bukan sekadar</WordReveal> <WordReveal className="muted-word">menghafal rumus.</WordReveal></h2>
+          <div className="intro-copy fade-up">
+            <p>Matematika adalah cara untuk melihat pola, mengajukan pertanyaan, dan memahami dunia. Shio Math hadir untuk membuat perjalanan itu terasa lebih dekat, kreatif, dan bermakna.</p>
+            <p>Kami menggabungkan pembelajaran konseptual, visual, dan penerapan nyata agar setiap ide punya ruang untuk berkembang.</p>
+            <a className="underlined-link" href="#explore">Kenali ruang eksplorasi kami <Arrow /></a>
+          </div>
+        </div>
+        <div className="principle-strip line-reveal">
+          <div><span>01</span><strong>Curiosity</strong><small>Mulai dari rasa ingin tahu.</small></div>
+          <div><span>02</span><strong>Clarity</strong><small>Memahami sebelum menghafal.</small></div>
+          <div><span>03</span><strong>Connection</strong><small>Menghubungkan ide dan realitas.</small></div>
+        </div>
+      </section>
+
+      <section className="explore-section section-shell" id="explore">
+        <div className="section-topline">
+          <div className="section-index"><span>02</span> / EXPLORE THE VERSE</div>
+          <p className="section-aside">Satu semesta, beragam cara<br />untuk memahami matematika.</p>
+        </div>
+        <div className="explore-heading">
+          <h2 className="section-heading"><WordReveal>Jelajahi Shio</WordReveal> <WordReveal className="gradient-text">Mathverse.</WordReveal></h2>
+          <p className="explore-lead fade-up">Setiap perjalanan memiliki pintu masuknya sendiri. Pilih ruang yang ingin kamu jelajahi.</p>
+        </div>
+        <div className="world-grid">
+          {worlds.map((world, index) => (
+            <motion.article
+              className={`world-card world-card-${index + 1}`}
+              key={world.number}
+              initial={{ opacity: 0, y: 36 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.18 }}
+              transition={{ duration: 0.7, delay: index * 0.12, ease: [0.22, 1, 0.36, 1] }}
+              whileHover={{ y: -9, transition: { duration: 0.25 } }}
+            >
+              <div className="card-top"><span>WORLD {world.number}</span><span className="card-arrow"><Arrow diagonal /></span></div>
+              <div className="card-symbol">{world.symbol}</div>
+              <div className="card-content">
+                <span className="card-eyebrow">{world.eyebrow}</span>
+                <h3>{world.title}</h3>
+                <p>{world.description}</p>
+              </div>
+              <div className="card-bottom"><span>{world.tag}</span><span>EXPLORE <Arrow /></span></div>
+            </motion.article>
+          ))}
+        </div>
+      </section>
+
+      <section className="approach-section section-shell">
+        <div className="approach-visual fade-up">
+          <div className="visual-glow" />
+          <div className="formula-card formula-main"><span>IDEA / 001</span><strong>f(x) = ?</strong><small>Every question begins somewhere.</small></div>
+          <div className="formula-card formula-small"><span>DATA POINT</span><strong>μ · σ²</strong></div>
+          <div className="visual-orbit orbit-a" /><div className="visual-orbit orbit-b" />
+          <span className="visual-cross">✳</span>
+        </div>
+        <div className="approach-copy">
+          <div className="section-index"><span>03</span> / OUR APPROACH</div>
+          <h2 className="section-heading"><WordReveal>Ide besar,</WordReveal> <WordReveal className="gradient-text">dimulai dari</WordReveal> <WordReveal>pertanyaan sederhana.</WordReveal></h2>
+          <p className="approach-description fade-up">Kami percaya proses belajar yang baik tidak berhenti pada jawaban akhir. Ada proses bertanya, mencoba, menguji, dan menghubungkan pengetahuan dengan konteks yang lebih luas.</p>
+          <div className="activity-list">
+            {activities.map((item) => (
+              <div className="activity-item fade-up" key={item.id}>
+                <span className="activity-icon">{item.icon}</span>
+                <div><h3>{item.title}</h3><p>{item.text}</p></div>
+                <span className="activity-id">{item.id}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="publication-section section-shell" id="publication">
+        <div className="section-topline">
+          <div className="section-index"><span>04</span> / NOTES & PUBLICATIONS</div>
+          <span className="mono-label">FIELD NOTES · 2026</span>
+        </div>
+        <div className="publication-heading">
+          <h2 className="section-heading"><WordReveal>Catatan dari</WordReveal> <WordReveal className="gradient-text">ruang eksplorasi.</WordReveal></h2>
+          <p className="fade-up">Kumpulan materi, tulisan, dan hasil eksplorasi yang kami bagikan.</p>
+        </div>
+        <div className="publication-card fade-up">
+          <div className="publication-art"><span className="pub-art-label">SHIO MATH / RESEARCH NOTES</span><div className="pub-equation">∫ <i>f</i>(x) dx</div><div className="pub-art-bottom">A STUDY OF<br />MATHEMATICAL IDEAS</div></div>
+          <div className="publication-info">
+            <span className="card-eyebrow">LEARNING MATERIALS & DATA STORIES</span>
+            <h3>Pengetahuan tumbuh ketika dibagikan.</h3>
+            <p>Temukan catatan pembelajaran, pembahasan konsep, dan eksplorasi data dari Shio Math. Bagian ini dapat dikembangkan menjadi katalog publikasi dan dokumentasi karya.</p>
+            <a href="https://www.instagram.com/shiomath_/" target="_blank" rel="noreferrer" className="underlined-link">Kunjungi Instagram Shio Math <Arrow diagonal /></a>
+          </div>
+        </div>
+      </section>
+
+      <section className="contact-section section-shell" id="contact">
+        <div className="contact-orb" />
+        <div className="section-index"><span>05</span> / BEGIN A CONVERSATION</div>
+        <h2><WordReveal>Punya ide untuk</WordReveal><br /><WordReveal className="gradient-text">dijelajahi bersama?</WordReveal></h2>
+        <p>Mari bertukar gagasan, belajar bersama, atau membuka peluang kolaborasi.</p>
+        <a href="mailto:hello@shiomath.com" className="button button-dark">Hubungi Shio Math <Arrow diagonal /></a>
+        <span className="contact-decoration">∴</span>
+      </section>
+
+      <footer className="site-footer section-shell">
+        <div className="footer-main">
+          <a className="brand footer-brand" href="#home"><span className="brand-mark">S<span>∴</span></span><span className="brand-name">shio<span>math</span></span></a>
+          <p>A space to explore mathematics,<br />statistics, and everything in between.</p>
+          <div className="footer-social"><a href="https://www.instagram.com/shiomath_/" target="_blank" rel="noreferrer">Instagram <Arrow diagonal /></a><a href="#contact">Email <Arrow diagonal /></a></div>
+        </div>
+        <div className="footer-bottom"><span>© 2026 SHIO MATH. ALL RIGHTS RESERVED.</span><span>MADE FOR THE CURIOUS <i>✳</i></span><a href="#home">BACK TO TOP ↑</a></div>
+      </footer>
+    </main>
+  );
+}
