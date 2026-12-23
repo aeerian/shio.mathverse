@@ -35,7 +35,7 @@ const worlds = [
     description: "Eksplorasi materi matematika, soal-soal UTBK, dan soal-soal harian.",
     tag: "Pembelajaran Matematika",
     symbol: "∑",
-    link: "https://sites.google.com/view/shio-math/halaman-utama".
+    link: "https://sites.google.com/view/shio-math/halaman-utama",
   },
   {
     number: "02",
