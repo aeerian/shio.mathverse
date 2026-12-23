@@ -42,9 +42,9 @@ const worlds = [
 ];
 
 const activities = [
-  { id: "A", title: "Belajar konsep", text: "Materi matematika dan statistika yang disusun agar lebih mudah dieksplorasi.", icon: "∫" },
-  { id: "B", title: "Menganalisis data", text: "Eksplorasi data, interpretasi hasil, dan penerapan metode statistik.", icon: "⌁" },
-  { id: "C", title: "Berbagi gagasan", text: "Publikasi, catatan pembelajaran, dan kolaborasi lintas bidang.", icon: "✳" },
+  { id: "A", title: "Belajar konsep", text: "Menyediakan rangkuman materi matematika yang dipublikasikan di laman sosial media Shio Mathverse.", icon: "∫" },
+  { id: "B", title: "TKA & UTBK", text: "Membantu persiapan untuk tes berbasis komputer dan tes perguruan tinggi.", icon: "⌁" },
+  { id: "C", title: "Shiotistics (Chi Data)", text: "Tempat terbaik untuk analisis data kamu [COMING SOON].", icon: "σ" },
 ];
 
 function WordReveal({ children, className = "" }) {
