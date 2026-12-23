@@ -193,7 +193,7 @@ export default function App() {
             <a href="#explore" className="button button-dark">Jelajahi dunia Shio <Arrow /></a>
             <a href="#about" className="text-link">Kenali Shio Math <Arrow diagonal /></a>
           </div>
-          <div className="hero-footnote"><span>01 / 03</span><span className="footnote-line" /><span>MATEMATIKA · TKA & UTBK · STATISTIKA & SAINS DATA</span></div>
+          <div className="hero-footnote"><span>01 / 03</span><span>MATEMATIKA · TKA & UTBK · STATISTIKA & SAINS DATA</span></div>
         </div>
 
         <div className="hero-art" aria-label="Abstract mathematical aurora illustration">
@@ -210,7 +210,7 @@ export default function App() {
           </div>
           <div className="art-note"><span className="note-star">✳</span><span>Mathematics is<br />an ongoing journey.</span></div>
         </div>
-        <div className="hero-bottom-label">EST. 2025 <span>✳</span> SHIO MATHVERSE : INDEPENDENT LEARNING INITIATIVE</div>
+        <div className="hero-bottom-label">EST. 2025 <span>✳</span> SHIO MATHVERSE | INDEPENDENT LEARNING INITIATIVE</div>
       </section>
 
       <section className="intro-section section-shell" id="about">
