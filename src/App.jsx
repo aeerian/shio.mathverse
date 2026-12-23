@@ -278,12 +278,10 @@ export default function App() {
 
       <section className="explore-section section-shell" id="explore">
         <div className="section-topline">
-          <div className="section-index"><span>02</span> / EXPLORE THE VERSE</div>
-          <p className="section-aside">Satu semesta, beragam cara<br />untuk memahami matematika.</p>
+          <div className="section-index"><span>02</span> / BIDANG KAMI</div>
         </div>
         <div className="explore-heading">
           <h2 className="section-heading"><WordReveal>Jelajahi Shio</WordReveal> <WordReveal className="gradient-text">Mathverse.</WordReveal></h2>
-          <p className="explore-lead fade-up">Setiap perjalanan memiliki pintu masuknya sendiri. Pilih ruang yang ingin kamu jelajahi.</p>
         </div>
         <div className="world-grid">
           {worlds.map((world, index) => (
