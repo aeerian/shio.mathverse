@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
-import NewsSection from "./NewsSection";
+import NewsSection from "./NewSection";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -332,7 +332,7 @@ export default function App() {
         </div>
       </section>
 
-<NewsSection />
+<NewSection />
 
       <section className="contact-section section-shell" id="contact">
         <div className="contact-orb" />
