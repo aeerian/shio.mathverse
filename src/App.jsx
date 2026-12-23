@@ -332,7 +332,7 @@ export default function App() {
         </div>
       </section>
 
-<NewSection />
+<NewsSection />
 
       <section className="contact-section section-shell" id="contact">
         <div className="contact-orb" />
