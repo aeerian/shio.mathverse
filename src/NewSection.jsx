@@ -16,21 +16,11 @@ const newsData = [
     id: 2,
     category: "LEARNING MATERIALS",
     date: "20 Desember 2026",
-    title: "Catatan Matematika: Belajar Kalkulus Bersama Shio Math",
+    title: "Catatan Matematika: Pengantar Statistika Matematika",
     description:
-      "Menjelajahi konsep kalkulus melalui catatan pembelajaran yang disusun secara sistematis.",
+      "Kumpulan soal dan jawaban Pengantar Statistika Matematika.",
     link: "#",
     label: "02",
-  },
-  {
-    id: 3,
-    category: "DATA & RESEARCH",
-    date: "15 Desember 2026",
-    title: "Matematika di Balik Sistem Pity dalam Video Game",
-    description:
-      "Menggunakan pendekatan probabilitas untuk memahami mekanisme peluang dalam permainan.",
-    link: "#",
-    label: "03",
   },
 ];
 
