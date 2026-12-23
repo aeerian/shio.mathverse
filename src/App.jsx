@@ -339,7 +339,7 @@ export default function App() {
         <div className="section-index"><span>05</span> / BEGIN A CONVERSATION</div>
         <h2><WordReveal>Punya ide untuk</WordReveal><br /><WordReveal className="gradient-text">dijelajahi bersama?</WordReveal></h2>
         <p>Mari bertukar gagasan, belajar bersama, atau membuka peluang kolaborasi.</p>
-        <a href="mailto:shio.mathverse@gmail.com" className="button button-dark">Hubungi Shio Math <Arrow diagonal /></a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shio.mathverse@gmail.com" target="_blank" rel="noopener noreferrer" className="button button-dark">Hubungi Shio Math <Arrow diagonal /></a>
         <span className="contact-decoration">∴</span>
       </section>
 
