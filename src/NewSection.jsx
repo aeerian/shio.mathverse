@@ -26,7 +26,7 @@ const newsData = [
 
 function NewsSection() {
   return (
-    <section className="news-section" id="news">
+    <section className="news-section section-shell" id="news">
       <div className="news-header">
         <div>
           <span className="news-eyebrow">SHIO MATH JOURNAL</span>
