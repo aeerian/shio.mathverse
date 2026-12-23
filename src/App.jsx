@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
-import NewsSection from "./components/NewsSection";
+import NewsSection from "./NewsSection";
 
 gsap.registerPlugin(ScrollTrigger);
 
