@@ -35,6 +35,7 @@ const worlds = [
     description: "Eksplorasi materi matematika, soal-soal UTBK, dan soal-soal harian.",
     tag: "Pembelajaran Matematika",
     symbol: "∑",
+    link: "https://sites.google.com/view/shio-math/halaman-utama".
   },
   {
     number: "02",
@@ -43,6 +44,7 @@ const worlds = [
     description: "Membaca cerita di balik data melalui statistika [COMING SOON]",
     tag: "Jasa Analisis Data",
     symbol: "σ",
+    link: "https://shiomathverse-chi.vercel.app/#explore",
   },
   {
     number: "03",
@@ -51,6 +53,7 @@ const worlds = [
     description: "Ruang diskusi untuk memahami persoalan, membangun intuisi, dan menemukan cara berpikir matematis.",
     tag: "Learning Space",
     symbol: "⌘",
+    link : "https://shiomathverse-chi.vercel.app/#explore",
   },
 ];
 
@@ -295,6 +298,17 @@ export default function App() {
               transition={{ duration: 0.7, delay: index * 0.12, ease: [0.22, 1, 0.36, 1] }}
               whileHover={{ y: -9, transition: { duration: 0.25 } }}
             >
+              {/* TAMBAHAN MULAI */}
+  {world.link && (
+    <a
+      className="card-link"
+      href={world.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`Buka ${world.title}`}
+    />
+  )}
+  {/* TAMBAHAN SELESAI */}
               <div className="card-top"><span>WORLD {world.number}</span><span className="card-arrow"><Arrow diagonal /></span></div>
               <div className="card-symbol">{world.symbol}</div>
               <div className="card-content">
