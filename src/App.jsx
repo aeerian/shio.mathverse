@@ -60,37 +60,6 @@ const activities = [
   { id: "C", title: "Shiotistics (Chi Data)", text: "Tempat terbaik untuk analisis data kamu [COMING SOON].", icon: "σ" },
 ];
 
-
-const newsData = [
-  {
-    id: 1,
-    category: "ANNOUNCEMENT",
-    date: "23 DESEMBER 2026",
-    title: "Mengenal Lebih Dekat Shio Mathverse",
-    description:
-      "Ruang eksplorasi matematika yang menggabungkan pengetahuan, kreativitas, dan penerapan nyata.",
-    link: "#",
-  },
-  {
-    id: 2,
-    category: "LEARNING MATERIALS",
-    date: "20 DESEMBER 2026",
-    title: "Catatan Matematika: Pengantar Statistika Matematika",
-    description:
-      "Latihan dan pembahasan soal Pengantar Statistika Matematika.",
-    link: "#",
-  },
-  {
-    id: 3,
-    category: "DATA & RESEARCH",
-    date: "15 DESEMBER 2026",
-    title: "Matematika di Balik Sistem Pity",
-    description:
-      "Eksplorasi probabilitas untuk memahami mekanisme peluang dalam video game.",
-    link: "#",
-  },
-];
-
 function WordReveal({ children, className = "" }) {
   return (
     <span className={`word-reveal ${className}`} data-word-reveal>
@@ -363,64 +332,7 @@ export default function App() {
         </div>
       </section>
 
-      
-<section className="publication-section section-shell" id="publication">
-  <div className="section-topline">
-    <div className="section-index">
-      <span>04</span> / NEWS & UPDATES
-    </div>
-    <span className="mono-label">SHIO MATH JOURNAL · 2026</span>
-  </div>
-
-  <div className="publication-heading">
-    <h2 className="section-heading">
-      <WordReveal>Berita dari</WordReveal>{" "}
-      <WordReveal className="gradient-text">
-        ruang eksplorasi.
-      </WordReveal>
-    </h2>
-    <p className="fade-up">
-      Informasi terbaru, materi pembelajaran, dan berbagai
-      eksplorasi dari Shio Math.
-    </p>
-  </div>
-
-  <div className="news-grid">
-    {newsData.map((news) => (
-      <motion.article
-        className="news-card"
-        key={news.id}
-        initial={{ opacity: 0, y: 30 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
-        transition={{
-          duration: 0.7,
-          delay: (news.id - 1) * 0.12,
-        }}
-      >
-        <div className="news-card-top">
-          <span>0{news.id}</span>
-          <span>{news.category}</span>
-        </div>
-
-        <div className="news-card-content">
-          <span className="news-date">{news.date}</span>
-          <h3>{news.title}</h3>
-          <p>{news.description}</p>
-        </div>
-
-        <a
-          href={news.link}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="news-link"
-        >
-          READ ARTICLE <Arrow diagonal />
-        </a>
-      </motion.article>
-    ))}
-  </div>
-</section>
+<NewsSection />
 
       <section className="contact-section section-shell" id="contact">
         <div className="contact-orb" />
