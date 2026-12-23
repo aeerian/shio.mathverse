@@ -228,7 +228,7 @@ export default function App() {
 <div className="principle-section">
   {/* HEADER */}
   <div className="principle-heading fade-up">
-    <h3> </h3>
+    <h2> </h2>
     <h3>
       Konten Shio Math</h3>
     <p>
