@@ -224,19 +224,55 @@ export default function App() {
             <a className="underlined-link" href="#explore">Kenali ruang eksplorasi kami <Arrow /></a>
           </div>
         </div>
-        <div className="principle-heading fade-up">
-          <h3>Konten Shio Math</h3>
-          <p>
-            Konten Shio Math terdiri dari 3 konten utama.
-            Strategi pembelajaran Shio Mathverse menggunakan
-            konsep 5W + 1H untuk membedah masalah matematika.
-          </p>
-        </div>
-        <div className="principle-strip line-reveal">
-          <div><span>01</span><strong>Materi</strong><small>Bagian ini membahas secara mendalam (What, Why, dan How). Mulai dari konsep utama hingga penurunan rumus .</small></div>
-          <div><span>02</span><strong>TKA & UTBK</strong><small>Bagian ini membantu teman-teman agit yang akan menempuh tes TKA serta UTBK.</small></div>
-          <div><span>03</span><strong>Harian</strong><small>Bagian ini menjelaskan dan membahas di mana (Where) dan kapan (When) menggunakan perhitungan matematis dan siapa atau bidang (Who) yang dapat menggunakan.</small></div>
-        </div>
+        
+<div className="principle-section">
+
+  {/* HEADER */}
+  <div className="principle-heading fade-up">
+    <h3>Konten Shio Math</h3>
+    <p>
+      Konten Shio Math terdiri dari 3 konten utama.
+      Strategi pembelajaran Shio Mathverse menggunakan
+      konsep 5W + 1H untuk membedah masalah matematika.
+    </p>
+  </div>
+
+  {/* CONTENT */}
+  <div className="principle-strip line-reveal">
+
+    <div>
+      <span>01</span>
+      <strong>Materi</strong>
+      <small>
+        Bagian ini membahas secara mendalam
+        (What, Why, dan How). Mulai dari konsep
+        utama hingga penurunan rumus.
+      </small>
+    </div>
+
+    <div>
+      <span>02</span>
+      <strong>TKA & UTBK</strong>
+      <small>
+        Bagian ini membantu teman-teman yang akan
+        menempuh tes TKA serta UTBK.
+      </small>
+    </div>
+
+    <div>
+      <span>03</span>
+      <strong>Harian</strong>
+      <small>
+        Bagian ini menjelaskan di mana (Where)
+        dan kapan (When) menggunakan perhitungan
+        matematis serta siapa (Who) yang dapat
+        menggunakannya.
+      </small>
+    </div>
+
+  </div>
+</div>
+
       </section>
 
       <section className="explore-section section-shell" id="explore">
