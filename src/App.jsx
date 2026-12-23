@@ -7,6 +7,18 @@ import Lenis from "lenis";
 
 gsap.registerPlugin(ScrollTrigger);
 
+// ======================================
+// GREETING BERDASARKAN WAKTU LOKAL
+// ======================================
+function getGreeting() {
+  const hour = new Date().getHours();
+
+  if (hour >= 5 && hour < 11) return "pagi";
+  if (hour >= 11 && hour < 15) return "siang";
+  if (hour >= 15 && hour < 18) return "sore";
+  return "malam";
+}
+
 const navItems = [
   ["Tentang", "#about"],
   ["Eksplorasi", "#explore"],
@@ -60,6 +72,7 @@ function Arrow({ diagonal = false }) {
 }
 
 export default function App() {
+  const greeting = getGreeting();
   const root = useRef(null);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -169,11 +182,11 @@ export default function App() {
         <div className="hero-content">
           <div className="hero-kicker"><span className="status-dot" /> A SPACE TO EXPLORE MATHEMATICS</div>
           <h1>
-            <WordReveal>Temukan makna</WordReveal>
+            <WordReveal>Halo, selamat {greeting}!</WordReveal>
             <WordReveal className="gradient-text">di balik angka.</WordReveal>
           </h1>
           <p className="hero-copy">
-            Selamat datang di <strong>Shio Math</strong> — ruang untuk mempelajari matematika,
+            Selamat datang di <strong>Shio Math</strong>, ruang untuk mempelajari matematika,
             memahami data, dan menemukan bagaimana keduanya hadir dalam kehidupan.
           </p>
           <div className="hero-actions">
