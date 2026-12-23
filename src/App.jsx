@@ -229,6 +229,8 @@ export default function App() {
 
   {/* HEADER */}
   <div className="principle-heading fade-up">
+    <p> </p>
+    <p> </p>
     <h3>Konten Shio Math</h3>
     <p>
       Konten Shio Math terdiri dari 3 konten utama.
