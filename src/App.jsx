@@ -17,7 +17,7 @@ const navItems = [
 const worlds = [
   {
     number: "01",
-    eyebrow: "FOUNDATION · CONCEPTS",
+    eyebrow: "MATERI MATEMATIKA · MATERI UTBK · HARIAN",
     title: "Matematika",
     description: "Menjelajahi konsep matematika dari dasar hingga tingkat lanjut melalui penjelasan yang terstruktur dan visual.",
     tag: "Pure Mathematics",
