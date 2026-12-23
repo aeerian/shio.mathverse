@@ -37,8 +37,8 @@ const worlds = [
   },
   {
     number: "02",
-    eyebrow: "DATA · DISCOVERY",
-    title: "Shiotistics",
+    eyebrow: "STATISTIKA · SAINS DATA",
+    title: "Shiotistics (Chi Data)",
     description: "Membaca cerita di balik data melalui statistika [COMING SOON]",
     tag: "Jasa Analisis Data",
     symbol: "σ",
@@ -180,20 +180,20 @@ export default function App() {
 
       <section className="hero section-shell" id="home">
         <div className="hero-content">
-          <div className="hero-kicker"><span className="status-dot" /> A SPACE TO EXPLORE MATHEMATICS</div>
+          <div className="hero-kicker"><span className="status-dot" /> OFFICIAL WEBSITE OF SHIO MATHVERSE </div>
           <h1>
             <WordReveal>Halo, selamat {greeting}!</WordReveal>
             <WordReveal className="gradient-text">di balik angka.</WordReveal>
           </h1>
           <p className="hero-copy">
-            Selamat datang di <strong>Shio Math</strong>, ruang untuk mempelajari matematika,
+            Selamat datang di laman <strong>Shio Math</strong>, ruang untuk belajar mandiri,
             memahami data, dan menemukan bagaimana keduanya hadir dalam kehidupan.
           </p>
           <div className="hero-actions">
             <a href="#explore" className="button button-dark">Jelajahi dunia Shio <Arrow /></a>
             <a href="#about" className="text-link">Kenali Shio Math <Arrow diagonal /></a>
           </div>
-          <div className="hero-footnote"><span>01 / 03</span><span className="footnote-line" /><span>LEARN · DISCOVER · CREATE</span></div>
+          <div className="hero-footnote"><span>01 / 03</span><span className="footnote-line" /><span>MATEMATIKA · TKA & UTBK · STATISTIKA & SAINS DATA</span></div>
         </div>
 
         <div className="hero-art" aria-label="Abstract mathematical aurora illustration">
@@ -210,15 +210,16 @@ export default function App() {
           </div>
           <div className="art-note"><span className="note-star">✳</span><span>Mathematics is<br />an ongoing journey.</span></div>
         </div>
-        <div className="hero-bottom-label">EST. 2026 <span>✳</span> AN INDEPENDENT LEARNING INITIATIVE</div>
+        <div className="hero-bottom-label">EST. 2025 <span>✳</span> SHIO MATHVERSE : INDEPENDENT LEARNING INITIATIVE</div>
       </section>
 
       <section className="intro-section section-shell" id="about">
-        <div className="section-index fade-up"><span>01</span> / ABOUT THE SPACE</div>
+        <div className="section-index fade-up"><span>01</span> / ABOUT US</div>
         <div className="intro-grid">
-          <h2 className="section-heading"><WordReveal>Belajar bukan sekadar</WordReveal> <WordReveal className="muted-word">menghafal rumus.</WordReveal></h2>
+          <h2 className="section-heading"><WordReveal>Matematika bukan sekadar</WordReveal> <WordReveal className="muted-word">menghafal rumus.</WordReveal></h2>
           <div className="intro-copy fade-up">
-            <p>Matematika adalah cara untuk melihat pola, mengajukan pertanyaan, dan memahami dunia. Shio Math hadir untuk membuat perjalanan itu terasa lebih dekat, kreatif, dan bermakna.</p>
+            <p>Matematika adalah dasar dari segala hal.</p>
+            <p>- Zibai </p>
             <p>Kami menggabungkan pembelajaran konseptual, visual, dan penerapan nyata agar setiap ide punya ruang untuk berkembang.</p>
             <a className="underlined-link" href="#explore">Kenali ruang eksplorasi kami <Arrow /></a>
           </div>
