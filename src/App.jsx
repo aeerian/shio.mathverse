@@ -193,7 +193,7 @@ export default function App() {
             <a href="#explore" className="button button-dark">Jelajahi dunia Shio <Arrow /></a>
             <a href="#about" className="text-link">Kenali Shio Math <Arrow diagonal /></a>
           </div>
-          <div className="hero-footnote"><span>01 / 03</span><span>MATEMATIKA · TKA & UTBK · STATISTIKA & SAINS DATA</span></div>
+          <div className="hero-footnote"><span>MATEMATIKA · TKA & UTBK · STATISTIKA & SAINS DATA</span></div>
         </div>
 
         <div className="hero-art" aria-label="Abstract mathematical aurora illustration">
@@ -218,16 +218,18 @@ export default function App() {
         <div className="intro-grid">
           <h2 className="section-heading"><WordReveal>Matematika bukan sekadar</WordReveal> <WordReveal className="muted-word">menghafal rumus.</WordReveal></h2>
           <div className="intro-copy fade-up">
-            <p>Matematika adalah dasar dari segala hal.</p>
-            <p>- Zibai </p>
+            <p>Matematika adalah dasar dari segala hal. ~ Zibai</p>
+            <p> Shio Mathverse merupakan platform pembelajaran mandiri yang menyediakan edukasi matematika serta layanan analisis dan konsultasi data. </p>
             <p>Kami menggabungkan pembelajaran konseptual, visual, dan penerapan nyata agar setiap ide punya ruang untuk berkembang.</p>
             <a className="underlined-link" href="#explore">Kenali ruang eksplorasi kami <Arrow /></a>
           </div>
         </div>
         <div className="principle-strip line-reveal">
-          <div><span>01</span><strong>Curiosity</strong><small>Mulai dari rasa ingin tahu.</small></div>
-          <div><span>02</span><strong>Clarity</strong><small>Memahami sebelum menghafal.</small></div>
-          <div><span>03</span><strong>Connection</strong><small>Menghubungkan ide dan realitas.</small></div>
+          <h3>Konten Shio Math</h3>
+          <span>Konten Shio Math terdiri dari 3 konten utama. Strategi pembelajaran Shio Mathverse menggunakan konsep 5W + 1H untuk membedah masalah matematika</span>
+          <div><span>01</span><strong>Materi</strong><small>Bagian ini membahas secara mendalam (What, Why, dan How). Mulai dari konsep utama hingga penurunan rumus .</small></div>
+          <div><span>02</span><strong>TKA & UTBK</strong><small>Bagian ini membantu teman-teman agit yang akan menempuh tes TKA serta UTBK.</small></div>
+          <div><span>03</span><strong>Harian</strong><small>Bagian ini menjelaskan dan membahas di mana (Where) dan kapan (When) menggunakan perhitungan matematis dan siapa atau bidang (Who) yang dapat menggunakan.</small></div>
         </div>
       </section>
 
@@ -320,10 +322,10 @@ export default function App() {
       <footer className="site-footer section-shell">
         <div className="footer-main">
           <a className="brand footer-brand" href="#home"><span className="brand-mark">S<span>∴</span></span><span className="brand-name">shio<span>math</span></span></a>
-          <p>A space to explore mathematics,<br />statistics, and everything in between.</p>
+          <p>A ruang untuk belajar matematika,<br />konsultasi statistika, dan penerapannya.</p>
           <div className="footer-social"><a href="https://www.instagram.com/shiomath_/" target="_blank" rel="noreferrer">Instagram <Arrow diagonal /></a><a href="#contact">Email <Arrow diagonal /></a></div>
         </div>
-        <div className="footer-bottom"><span>© 2026 SHIO MATH. ALL RIGHTS RESERVED.</span><span>MADE FOR THE CURIOUS <i>✳</i></span><a href="#home">BACK TO TOP ↑</a></div>
+        <div className="footer-bottom"><span>© 2025 SHIO MATH. ALL RIGHTS RESERVED.</span><span>MADE WITH LOVE <i>✳</i></span><a href="#home">BACK TO TOP ↑</a></div>
       </footer>
     </main>
   );
