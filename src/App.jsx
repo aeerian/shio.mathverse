@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
-import NewsSection from "./NewSection";
+import NewsSection from "./NewsSection";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -23,7 +23,7 @@ function getGreeting() {
 const navItems = [
   ["Tentang", "#about"],
   ["Eksplorasi", "#explore"],
-  ["Berita Publikasi", "#publication"],
+  ["Berita Publikasi", "#news"],
   ["Kontak", "#contact"],
 ];
 
@@ -332,7 +332,7 @@ export default function App() {
         </div>
       </section>
 
-<NewSection />
+<NewsSection />
 
       <section className="contact-section section-shell" id="contact">
         <div className="contact-orb" />
