@@ -19,7 +19,7 @@ const newsData = [
     title: "Catatan Matematika: Pengantar Statistika Matematika",
     description:
       "Kumpulan soal dan jawaban Pengantar Statistika Matematika.",
-    link: "#",
+    link: "https://drive.google.com/drive/folders/1aIg9EK6twKwzv-GBa6U5wBR_wv7F4oCI?usp=sharing",
     label: "02",
   },
 ];
