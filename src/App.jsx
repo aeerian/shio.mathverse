@@ -17,7 +17,7 @@ const navItems = [
 const worlds = [
   {
     number: "01",
-    eyebrow: "MATERI MATEMATIKA · MATERI UTBK · HARIAN",
+    eyebrow: "MATERI MATEMATIKA · TKA & UTBK · HARIAN",
     title: "Matematika",
     description: "Eksplorasi materi matematika, soal-soal UTBK, dan soal-soal harian.",
     tag: "Pembelajaran Matematika",
