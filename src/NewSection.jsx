@@ -1,5 +1,5 @@
 
-import "./NewsSection.css";
+import "./NewSection.css";
 
 const newsData = [
   {
