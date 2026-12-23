@@ -1,5 +1,5 @@
-
-import "./NewsSection.css";
+import React from "react";
+import "./NewSection.css";
 
 const newsData = [
   {
