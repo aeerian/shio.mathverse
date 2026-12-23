@@ -300,3 +300,5 @@ h1 { font: 700 clamp(54px, 6.1vw, 83px)/1.06 Manrope, sans-serif; letter-spacing
     grid-template-columns: 1fr;
   }
 }
+.world-card { position: relative; }
+.card-link { position: absolute; inset: 0; z-index: 5; }
