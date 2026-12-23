@@ -14,13 +14,23 @@ const newsData = [
   },
   {
     id: 2,
-    category: "LEARNING MATERIALS",
+    category: "LATIHAN SOAL",
     date: "20 Desember 2026",
     title: "Catatan Matematika: Pengantar Statistika Matematika",
     description:
       "Kumpulan soal dan jawaban Pengantar Statistika Matematika.",
     link: "https://drive.google.com/drive/folders/1aIg9EK6twKwzv-GBa6U5wBR_wv7F4oCI?usp=sharing",
     label: "02",
+  },
+  {
+    id: 3,
+    category: "PUBLIKASI",
+    date: "01 Oktober 2025",
+    title: "Integrasi Machine Learning dalam Game, Bisa Apa?",
+    description:
+      "Penerapan regresi logistik multinomial dan machine learning, untuk menyelesaikan permasalahan klasifikasi multikelas dalam konteks video game.",
+    link: "https://jos.unsoed.ac.id/index.php/skewness/article/view/18439/7714",
+    label: "03",
   },
 ];
 
