@@ -226,10 +226,11 @@ export default function App() {
         </div>
         
 <div className="principle-section">
-
   {/* HEADER */}
   <div className="principle-heading fade-up">
-    <h3>Konten Shio Math</h3>
+    <h3> </h3>
+    <h3>
+      Konten Shio Math</h3>
     <p>
       Konten Shio Math terdiri dari 3 konten utama.
       Strategi pembelajaran Shio Mathverse menggunakan
