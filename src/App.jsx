@@ -75,9 +75,9 @@ const newsData = [
     id: 2,
     category: "LEARNING MATERIALS",
     date: "20 DESEMBER 2026",
-    title: "Catatan Matematika: Kalkulus II",
+    title: "Catatan Matematika: Pengantar Statistika Matematika",
     description:
-      "Menjelajahi konsep dan teknik pengintegralan melalui catatan pembelajaran Shio Math.",
+      "Latihan dan pembahasan soal Pengantar Statistika Matematika.",
     link: "#",
   },
   {
