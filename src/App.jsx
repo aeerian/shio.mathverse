@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 import NewsSection from "./NewSection";
+import "./dark.css";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -79,7 +80,13 @@ export default function App() {
   const greeting = getGreeting();
   const root = useRef(null);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [theme, setTheme] = useState(() => localStorage.getItem("theme") || "light");
 
+useEffect(() => {
+  document.documentElement.dataset.theme = theme;
+  localStorage.setItem("theme", theme);
+}, [theme]);
+  
   useEffect(() => {
     const ctx = gsap.context(() => {
       // Split heading text into word spans and reveal each word on scroll.
@@ -180,6 +187,13 @@ export default function App() {
           ))}
           <a className="nav-cta" href="#contact" onClick={closeMenu}>Mari terhubung <Arrow diagonal /></a>
         </nav>
+        <button
+  className="theme-toggle"
+  onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+  aria-label={theme === "dark" ? "Pakai mode terang" : "Pakai mode gelap"}
+>
+  {theme === "dark" ? "☀" : "☾"}
+</button>
       </header>
 
       <section className="hero section-shell" id="home">
