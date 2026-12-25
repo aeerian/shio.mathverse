@@ -1,0 +1,30 @@
+.theme-toggle { width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--ink); cursor: pointer; }
+.nav-links { margin-left: auto; margin-right: 24px; }
+.menu-toggle { order: 3; }
+@media (max-width: 650px) {
+  .nav-links { margin: 0; }
+  .theme-toggle { margin-left: auto; margin-right: 8px; }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: #ece9f7;
+  background: #171524;
+  --cloud: #171524;
+  --ink: #ece9f7;
+  --line: rgba(214, 200, 255, .16);
+}
+[data-theme="dark"] .ambient { opacity: .16; }
+[data-theme="dark"] :is(.brand-name span, .nav-links, .hero-kicker, .hero-copy, .text-link, .hero-footnote, .hero-bottom-label, .art-note, .orbit-caption, .section-index, .muted-word, .intro-copy p, .approach-description, .principle-strip small, .card-top, .card-bottom, .card-content p, .card-eyebrow, .activity-item p, .activity-id, .contact-section p, .footer-main p, .footer-bottom, .news-header p, .news-index, .news-date, .news-card p) { color: #aaa5c0; }
+[data-theme="dark"] :is(.hero-copy strong, .news-section, .news-card h3, .card-bottom span:last-child) { color: #ece9f7; }
+[data-theme="dark"] :is(.news-link, .news-category) { color: #c4adf0; }
+[data-theme="dark"] .button-dark { background: #d6b9ff; color: #1c192b; }
+[data-theme="dark"] :is(.world-card, .formula-card) { background: rgba(255, 255, 255, .05); border-color: var(--line); }
+[data-theme="dark"] .world-card::before { opacity: .2; }
+[data-theme="dark"] .approach-visual { background: linear-gradient(145deg, #3a2f5c, #24324f 55%, #201d31); }
+[data-theme="dark"] .visual-glow { opacity: .15; }
+[data-theme="dark"] :is(.formula-main strong, .formula-small strong, .orbit-core, .activity-icon, .float-symbol) { color: #d9caff; }
+[data-theme="dark"] .orbit-core { background: linear-gradient(145deg, #453868, #2b3a5c); box-shadow: 0 25px 80px rgba(150, 120, 220, .25); }
+[data-theme="dark"] .hero-orbit { background: radial-gradient(circle, rgba(214, 185, 255, .18), transparent 70%); }
+[data-theme="dark"] :is(.news-card, .news-link) { border-color: var(--line); }
+[data-theme="dark"] .nav-links.open { background: #171524; }
