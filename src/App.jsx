@@ -168,7 +168,7 @@ export default function App() {
 
       <header className="site-header">
         <a className="brand" href="#home" onClick={closeMenu} aria-label="Shio Math home">
-          <img className="brand-logo" src="/public/favicon.png" alt="" />
+          <img className="brand-logo" src="/logo.png" alt="" />
           <span className="brand-name">shio<span>math</span></span>
         </a>
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
