@@ -72,7 +72,7 @@ function WordReveal({ children, className = "" }) {
 }
 
 function Arrow({ diagonal = false }) {
-  return <span aria-hidden="true" className="arrow">{diagonal ? "↗" : "→"}</span>;
+  return <span aria-hidden="true" className="arrow">{diagonal ? "•↗" : "•→"}</span>;
 }
 
 export default function App() {
