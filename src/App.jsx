@@ -211,7 +211,6 @@ useEffect(() => {
             <a href="#explore" className="button button-dark">Jelajahi dunia Shio <Arrow /></a>
             <a href="#about" className="text-link">Kenali Shio Math <Arrow diagonal /></a>
           </div>
-          <div className="hero-footnote"><span>MATEMATIKA · TKA & UTBK · STATISTIKA & SAINS DATA</span></div>
         </div>
 
         <div className="hero-art" aria-label="Abstract mathematical aurora illustration">
@@ -224,10 +223,10 @@ useEffect(() => {
             <span className="float-symbol symbol-two">∑</span>
             <span className="float-symbol symbol-three">∞</span>
             <span className="float-symbol symbol-four">x²</span>
-            <div className="orbit-caption">THE LANGUAGE<br />OF THE UNIVERSE</div>
           </div>
-          <div className="art-note"><span className="note-star">✳</span><span>Mathematics is<br />an ongoing journey.</span></div>
         </div>
+        <div className="hero-footnote"><span>MATEMATIKA · TKA & UTBK · STATISTIKA & SAINS DATA</span></div>
+        <p> </p>
         <div className="hero-bottom-label">EST. 2025 <span>✳</span> SHIO MATHVERSE | INDEPENDENT LEARNING INITIATIVE</div>
       </section>
 
