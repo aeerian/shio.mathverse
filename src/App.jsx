@@ -176,7 +176,7 @@ useEffect(() => {
       <header className="site-header">
         <a className="brand" href="#home" onClick={closeMenu} aria-label="Shio Math home">
           <img className="brand-logo" src="/logo.png" alt="" />
-          <span className="brand-name">shio<span>math</span></span>
+          <span className="brand-name">shio<span>mathverse</span></span>
         </a>
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
           <span /><span />
@@ -204,11 +204,11 @@ useEffect(() => {
             <WordReveal className="gradient-text">di balik angka.</WordReveal>
           </h1>
           <p className="hero-copy">
-            Selamat datang di laman <strong>Shio Math</strong>, ruang untuk belajar mandiri,
+            Selamat datang di laman <strong>Shio Mathverse</strong>, ruang untuk belajar mandiri,
             memahami data, dan menemukan bagaimana keduanya hadir dalam kehidupan.
           </p>
           <div className="hero-actions">
-            <a href="#explore" className="button button-dark">Jelajahi dunia Shio <Arrow /></a>
+            <a href="#explore" className="button button-dark">Produk Shio Mathverse <Arrow /></a>
             <a href="#about" className="text-link">Kenali Shio Math <Arrow diagonal /></a>
           </div>
         </div>
@@ -238,7 +238,7 @@ useEffect(() => {
             <p>Matematika adalah dasar dari segala hal. ~ Zibai</p>
             <p> Shio Mathverse merupakan platform pembelajaran mandiri yang menyediakan edukasi matematika serta layanan analisis dan konsultasi data. </p>
             <p>Kami menggabungkan pembelajaran konseptual, visual, dan penerapan nyata agar setiap ide punya ruang untuk berkembang.</p>
-            <a className="underlined-link" href="#explore">Kenali ruang eksplorasi kami <Arrow /></a>
+            <a className="underlined-link" href="#explore">Kenali produk kami <Arrow /></a>
           </div>
         </div>
         
@@ -247,11 +247,11 @@ useEffect(() => {
   <div className="principle-heading fade-up">
     <h2> </h2>
     <h3>
-      Konten Shio Math</h3>
+      Produk Unggulan - Shio Math</h3>
     <p>
-      Konten Shio Math terdiri dari 3 konten utama.
-      Strategi pembelajaran Shio Mathverse menggunakan
-      konsep 5W + 1H untuk membedah masalah matematika.
+      Produk Shio Math terdiri dari konten matematika, diktat (catatan belajar), 
+      hingga bank soal. Strategi belajar Shio Math menekankan metode
+      SDL (Self-Directed Learning). 
     </p>
   </div>
 
@@ -262,9 +262,9 @@ useEffect(() => {
       <span>01</span>
       <strong>Materi</strong>
       <small>
-        Bagian ini membahas secara mendalam
-        (What, Why, dan How). Mulai dari konsep
-        utama hingga penurunan rumus.
+        Pelajari matematika dari berbagai tingkat dan bidang, 
+        mulai dari pengenalan konsep hingga pembahasan teoretis yang lebih mendalam.
+        Dirancang untuk siapa pun yang ingin memahami matematika, bukan sekadar menggunakannya.
       </small>
     </div>
 
@@ -272,8 +272,8 @@ useEffect(() => {
       <span>02</span>
       <strong>TKA & UTBK</strong>
       <small>
-        Bagian ini membantu teman-teman yang akan
-        menempuh tes TKA serta UTBK.
+        Persiapkan dirimu menghadapi TKA dan UTBK melalui latihan soal, pembahasan, dan
+        strategi penyelesaian matematika yang dirancang untuk siswa kelas 12.
       </small>
     </div>
 
@@ -281,10 +281,9 @@ useEffect(() => {
       <span>03</span>
       <strong>Harian</strong>
       <small>
-        Bagian ini menjelaskan di mana (Where)
-        dan kapan (When) menggunakan perhitungan
-        matematis serta siapa (Who) yang dapat
-        menggunakannya.
+        Jelajahi bagaimana matematika hadir dalam kehidupan sehari-hari.
+        Dari fenomena sederhana hingga persoalan menarik,
+        temukan hubungan matematika dengan dunia di sekitar kita.
       </small>
     </div>
 
