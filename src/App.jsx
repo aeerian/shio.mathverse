@@ -32,7 +32,7 @@ const worlds = [
   {
     number: "01",
     eyebrow: "MATERI MATEMATIKA · TKA & UTBK · HARIAN",
-    title: "Matematika",
+    title: "Shio Math",
     description: "Eksplorasi materi matematika, soal-soal UTBK, dan soal-soal harian.",
     tag: "Pembelajaran Matematika",
     symbol: "∑",
@@ -321,7 +321,7 @@ useEffect(() => {
     />
   )}
   {/* TAMBAHAN SELESAI */}
-              <div className="card-top"><span>WORLD {world.number}</span><span className="card-arrow"><Arrow diagonal /></span></div>
+              <div className="card-top"><span>PRODUK {world.number}</span><span className="card-arrow"><Arrow diagonal /></span></div>
               <div className="card-symbol">{world.symbol}</div>
               <div className="card-content">
                 <span className="card-eyebrow">{world.eyebrow}</span>
